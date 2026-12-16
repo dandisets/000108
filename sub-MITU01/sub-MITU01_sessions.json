@@ -1,0 +1,8 @@
+{
+  "sample": {
+    "Description": "Sample imaged in this session (sample_id in samples.tsv)."
+  },
+  "stains": {
+    "Description": "Comma-separated stains imaged in this session (stain entity labels)."
+  }
+}

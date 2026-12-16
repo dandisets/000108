@@ -1,5 +1,45 @@
 {
-    "Name":"NGFF",
-    "BIDSVersion":"1.4.0",
-    "License": "MIT"
+  "Name": "Light sheet imaging of the human brain",
+  "BIDSVersion": "1.11.2",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Juhyuk Park",
+    "Ji Wang",
+    "Webster Guan",
+    "Lars A. Gjesteby",
+    "Dylan Pollack",
+    "Lee Kamentsky",
+    "Nicholas B. Evans",
+    "Jeff Stirman",
+    "Xinyi Gu",
+    "Chuanxi Zhao",
+    "Slayton Marx",
+    "Minyoung E. Kim",
+    "Seo Woo Choi",
+    "Michael Snyder",
+    "David Chavez",
+    "Clover Su-Arcaro",
+    "Yuxuan Tian",
+    "Chang Sin Park",
+    "Qiangge Zhang",
+    "Dae Hee Yun",
+    "Mira Moukheiber",
+    "Guoping Feng",
+    "X. William Yang",
+    "C. Dirk Keene",
+    "Patrick R. Hof",
+    "Satrajit S. Ghosh",
+    "Matthew P. Frosch",
+    "Laura J. Brattain",
+    "Kwanghun Chung"
+  ],
+  "Funding": [
+    "NIH"
+  ],
+  "ReferencesAndLinks": [
+    "doi:10.1126/science.adh9979",
+    "https://dandiarchive.org/dandiset/000108",
+    "https://biccn.github.io/Quarterly_Submission_Receipts/000108-dashboard.html"
+  ]
 }

@@ -1,0 +1,20 @@
+{
+  "BodyPart": "BRAIN",
+  "BodyPartDetails": "Entire brain",
+  "BodyPartDetailsOntology": "SNOMED",
+  "SampleEnvironment": "ex vivo",
+  "SampleEmbedding": "Elastic, exandable polyacrylamide hydrogel",
+  "SampleFixation": "PFA fixation followed by polyepoxy crosslinking",
+  "Pathology": "no pathology",
+  "SampleExtractionProtocol": "autopsy",
+  "SampleExtractionInstitution": "Massachusetts General Hospital",
+  "InstitutionName": "MIT",
+  "InstitutionAddress": "43 Vassar St, Cambridge, Ma.",
+  "InstitutionalDepartmentName": "Kwanghun Chung Lab",
+  "StationName": "oSPIM1",
+  "Immersion": "ExPROTOS",
+  "Magnification": 2,
+  "NumericalAperture": 0.1,
+  "SliceThickness": 1000,
+  "SampleStaining": "IBA1"
+}

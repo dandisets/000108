@@ -12,7 +12,6 @@
   "BodyPart": "BRAIN",
   "BodyPartDetails": "Entire brain",
   "BodyPartDetailsOntology": "SNOMED",
-  "Environment": "exvivo",
   "SampleEmbedding": "Elastic, exandable polyacrylamide hydrogel",
   "SampleFixation": "PFA fixation followed by polyepoxy crosslinking",
   "Pathology": "no pathology",
@@ -22,7 +21,13 @@
   "InstitutionName": "MIT",
   "InstitutionAddress": "43 Vassar St, Cambridge, Ma.",
   "InstitutionalDepartmentName": "Kwanghun Chung Lab",
-  "ChunkTransformMatrix": [
+  "PixelSizeUnits": "um",
+  "StationName": "oSPIM1",
+  "Immersion": "ExPROTOS",
+  "Magnification": 2,
+  "NumericalAperture": 0.1,
+  "SliceThickness": 1000,
+  "ChunkTransformationMatrix": [
     [
       2.564,
       0.0,
@@ -48,15 +53,10 @@
       1.0
     ]
   ],
-  "ChunkTransformMatrixAxis": [
+  "ChunkTransformationMatrixAxis": [
     "X",
     "Y",
     "Z"
   ],
-  "PixelSizeUnits": "um",
-  "StationName": "oSPIM1",
-  "Immersion": "ExPROTOS",
-  "Magnification": "2x",
-  "NumericalAperture": "0.1",
-  "SliceThickness": "1000"
+  "SampleEnvironment": "ex vivo"
 }
