@@ -1,0 +1,70 @@
+{
+  "Manufacturer": "Siemens",
+  "ManufacturersModelName": "MAGNETOM Terra",
+  "MagneticFieldStrength": 7,
+  "InstitutionName": "MGH, HST",
+  "PulseSequenceType": "GRE",
+  "RepetitionTime": 0.045,
+  "FlipAngle": 20,
+  "Description": "EPIC flip-2 volume (synthesized, corrected for B0 and B1+) of the brain of MITU01, converted from NIfTI to OME-Zarr without loss. Copied from DANDI:000026, where the same brain is named sub-KC001.",
+  "Sources": [
+    "https://api.dandiarchive.org/api/assets/f29d8fd2-203d-4254-938e-986844923498/download/"
+  ],
+  "SourceDataset": {
+    "dandiset": "DANDI:000026/draft",
+    "path": "derivatives/EPIC/sub-KC001/ses-MRI/anat/sub-KC001_ses-MRI_flip-2_VFA.nii.gz",
+    "original_subject": "sub-KC001",
+    "asset_id": "f29d8fd2-203d-4254-938e-986844923498",
+    "asset_modified": "2021-10-05T16:06:07.516985-04:00",
+    "sha256": "35ad5b8068ab36e267ab38c9d48cf16fd340fd9d85dd56e8d389392c899d1f44",
+    "size_bytes": 4786106011,
+    "license": "CC-BY-4.0"
+  },
+  "License": "CC-BY-4.0",
+  "Affine": {
+    "nifti_voxel_to_scanner_RAS_mm": [
+      [
+        0.0,
+        0.0,
+        0.11999999731779099,
+        -33.12639236450195
+      ],
+      [
+        0.11999999731779099,
+        0.0,
+        0.0,
+        -72.5975341796875
+      ],
+      [
+        0.0,
+        -0.11999999731779099,
+        0.0,
+        73.14285278320312
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "nifti_shape": [
+      1600,
+      1400,
+      640
+    ],
+    "zarr_axes": "z = S, y = A, x = R, micrometers, all increasing; translation = center of the first voxel",
+    "zarr_index_from_nifti_index": "z = 1399 - j, y = i, x = k"
+  },
+  "Conversion": {
+    "script": "scripts/nifti_to_omezarr.py in https://github.com/sensein/allineate",
+    "command": "python scripts/nifti_to_omezarr.py flip2.nii.gz sub-MITU01_ses-MRI_flip-2_VFA.ome.zarr --sidecar sub-MITU01_ses-MRI_flip-2_VFA.json --source-json flip2.json",
+    "software": {
+      "python": "3.12.13",
+      "numpy": "2.5.5",
+      "nibabel": "5.5.0",
+      "zarr": "3.4.2"
+    },
+    "format": "OME-Zarr 0.6, Zarr 3, float32, one shard per level, chunks 64, blosc zstd level 5 with shuffle"
+  }
+}

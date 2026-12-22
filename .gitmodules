@@ -17966,3 +17966,19 @@
 	path = staging-v3/a8d1e841-3598-482c-8ff3-88b840b4035d.ome.zarr
 	url = https://github.com/dandizarrs/dfc7561e-13dc-4992-aef3-799480be6b7a
 	datalad-id = d84d754d-cd15-4427-af70-1148ce0519b2
+[submodule "derivatives/EPIC/sub-MITU01/ses-MRI/anat/sub-MITU01_ses-MRI_flip-2_VFA.ome.zarr"]
+	path = derivatives/EPIC/sub-MITU01/ses-MRI/anat/sub-MITU01_ses-MRI_flip-2_VFA.ome.zarr
+	url = https://github.com/dandizarrs/cbaf26b7-01c0-49dc-9674-7bfe9a4b0759
+	datalad-id = a2b36462-f2e8-4c14-9229-033e13838dd3
+[submodule "derivatives/allineate/sub-MITU01/micr/sub-MITU01_sample-hemisphere_stain-LEC_space-individual_desc-stacked_SPIM.ome.zarr"]
+	path = derivatives/allineate/sub-MITU01/micr/sub-MITU01_sample-hemisphere_stain-LEC_space-individual_desc-stacked_SPIM.ome.zarr
+	url = https://github.com/dandizarrs/93b56b07-2ff7-438d-ad89-3ed46bf29ebc
+	datalad-id = 68808bfc-8976-4ac9-968f-13c9529f3195
+[submodule "derivatives/allineate/sub-MITU01/micr/sub-MITU01_sample-hemisphere_stain-NN_space-individual_desc-stacked_SPIM.ome.zarr"]
+	path = derivatives/allineate/sub-MITU01/micr/sub-MITU01_sample-hemisphere_stain-NN_space-individual_desc-stacked_SPIM.ome.zarr
+	url = https://github.com/dandizarrs/15af0974-845d-4684-80c3-b5f37a13b6a3
+	datalad-id = ceec1458-ed30-4577-97d5-d9900b4d034a
+[submodule "derivatives/allineate/sub-MITU01/micr/sub-MITU01_sample-hemisphere_stain-YO_space-individual_desc-stacked_SPIM.ome.zarr"]
+	path = derivatives/allineate/sub-MITU01/micr/sub-MITU01_sample-hemisphere_stain-YO_space-individual_desc-stacked_SPIM.ome.zarr
+	url = https://github.com/dandizarrs/50551cd5-1e92-456f-8425-f72ea51d1b50
+	datalad-id = 46cabb73-fee3-4d5e-a778-a6316fb07ac5

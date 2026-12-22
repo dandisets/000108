@@ -1,0 +1,6 @@
+{
+  "Description": "Sample of this folder.",
+  "sample_id": {
+    "Description": "sample-hemisphere is the hemisphere that the slabs of sub-MITU01 (sample-10 and so on in the raw data of DANDI:000108) were cut from. It is not a separate piece of tissue that was imaged."
+  }
+}

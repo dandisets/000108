@@ -1,0 +1,25 @@
+{
+  "Name": "EPIC outputs of the MRI of sub-MITU01",
+  "BIDSVersion": "1.11.2",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "GeneratedBy": [
+    {
+      "Name": "EPIC B0 correction and B1 transmit correction",
+      "Description": "B0 and B1 transmit field maps were used to correct the MRI volumes for magnetic and radio frequency field inhomogeneity. mri_ms_fitparms of FreeSurfer, given the B1 transmit field map, then synthesized volumes of different flip angles.",
+      "CodeURL": "https://github.com/freesurfer/freesurfer/blob/dev/mri_ms_fitparms/mri_ms_fitparms.cpp"
+    },
+    {
+      "Name": "nifti_to_omezarr.py",
+      "Description": "Conversion from NIfTI to OME-Zarr 0.6 without loss.",
+      "CodeURL": "https://github.com/sensein/allineate/blob/main/scripts/nifti_to_omezarr.py"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://dandiarchive.org/dandiset/000026/draft",
+      "Version": "draft, asset f29d8fd2-203d-4254-938e-986844923498"
+    }
+  ],
+  "Description": "Copied from DANDI:000026 (Human brain cell census for BA 44/45), derivatives/EPIC, where this brain is named sub-KC001."
+}

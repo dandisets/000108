@@ -19,23 +19,138 @@ assetsSummary:
     name: Brain Imaging Data Structure (BIDS)
     schemaKey: StandardsType
   measurementTechnique: []
-  numberOfBytes: 376026885115058
-  numberOfFiles: 8590
-  numberOfSamples: 147
+  numberOfBytes: 376129004651587
+  numberOfFiles: 8604
+  numberOfSamples: 148
   numberOfSubjects: 5
   schemaKey: AssetsSummary
   species: []
   variableMeasured: []
-citation: Kamentsky, Lee; Marx, Slayton; Park, Juhyuk; Su-Arcaro, Clover; Moukheiber,
-  Mira; Zhao, Victor (2023) Light sheet imaging of the human brain (Version draft)
-  [Data set]. DANDI archive. https://doi.org/10.80507/dandi.123456/0.123456.1234
+citation: Park, Juhyuk; Wang, Ji; Guan, Webster; Gjesteby, Lars; Pollack, Dylan; Kamentsky,
+  Lee; Evans, Nicholas B.; Stirman, Jeff; Gu, Xinyi; Zhao, Victor; Marx, Slayton;
+  Kim, Minyoung E.; Choi, Seo Woo; Snyder, Michael; Chavez, David; Su-Arcaro, Clover;
+  Tian, Yuxuan; Park, Chang Sin; Zhang, Qiangge; Yun, Dae Hee; Moukheiber, Mira; Feng,
+  Guoping; Yang, X. William; Keene, Christopher Dirk; Hof, Patrick R.; Ghosh, Satrajit
+  S.; Frosch, Matthew P.; Brattain, Laura J.; Chung, Kwanghun (2026) Light sheet imaging
+  of the human brain (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000108/draft
 contributor:
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/00y0zf565
+    name: Institute for Basic Science
+    schemaKey: Affiliation
+  - name: Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - name: Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  email: juhyuk@mit.edu
+  identifier: 0000-0002-1429-3399
+  includeInCitation: true
+  name: Park, Juhyuk
+  roleName:
+  - dcite:Author
+  - dcite:DataCollector
+  - dcite:Investigation
+  - dcite:ProjectMember
+  - dcite:Researcher
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - name: Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  identifier: 0000-0002-2657-9132
+  includeInCitation: true
+  name: Wang, Ji
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  identifier: 0000-0002-9115-9070
+  includeInCitation: true
+  name: Guan, Webster
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/022z6jk58
+    name: MIT Lincoln Laboratory
+    schemaKey: Affiliation
+  identifier: 0000-0002-5021-7705
+  includeInCitation: true
+  name: Gjesteby, Lars
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/022z6jk58
+    name: MIT Lincoln Laboratory
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Pollack, Dylan
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - name: Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  identifier: 0000-0002-8161-3604
   includeInCitation: true
   name: Kamentsky, Lee
-  roleName: []
+  roleName:
+  - dcite:Author
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - name: Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Evans, Nicholas B.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: LifeCanvas Technologies, Cambridge, MA 02141, USA
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Stirman, Jeff
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Department of Electrical Engineering and Computer Science, MIT, Cambridge,
+      MA 02139, USA
+    schemaKey: Affiliation
+  identifier: 0000-0001-9062-7146
+  includeInCitation: true
+  name: Gu, Xinyi
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  email: viczhao@mit.edu
+  identifier: 0000-0001-9694-7132
+  includeInCitation: true
+  name: Zhao, Victor
+  roleName:
+  - dcite:Software
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
   email: smarx@mit.edu
   identifier: 0000-0002-8209-0059
   includeInCitation: true
@@ -49,21 +164,47 @@ contributor:
   - dcite:Software
   - dcite:Supervision
   - dcite:Visualization
-  - dcite:ContactPerson
+  - dcite:Author
   schemaKey: Person
-- affiliation: []
-  email: juhyuk@mit.edu
-  identifier: 0000-0002-1429-3399
+- affiliation:
+  - name: Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  identifier: 0000-0002-8101-1259
   includeInCitation: true
-  name: Park, Juhyuk
+  name: Kim, Minyoung E.
   roleName:
   - dcite:Author
-  - dcite:DataCollector
-  - dcite:Investigation
-  - dcite:ProjectMember
-  - dcite:Researcher
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - name: Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  identifier: 0000-0002-5682-3714
+  includeInCitation: true
+  name: Choi, Seo Woo
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/022z6jk58
+    name: MIT Lincoln Laboratory
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Snyder, Michael
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/022z6jk58
+    name: MIT Lincoln Laboratory
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Chavez, David
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
   email: clover13@mit.edu
   identifier: 0000-0001-5658-5800
   includeInCitation: true
@@ -75,22 +216,156 @@ contributor:
   - dcite:ProjectAdministration
   - dcite:Supervision
   - dcite:Researcher
+  - dcite:Author
   schemaKey: Person
-- affiliation: []
+- affiliation:
+  - name: Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  identifier: 0000-0002-0695-5743
+  includeInCitation: true
+  name: Tian, Yuxuan
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/046rm7j60
+    name: University of California, Los Angeles
+    schemaKey: Affiliation
+  - name: Department of Psychiatry and Biobehavioral Sciences, David Geffen School
+      of Medicine at UCLA, Los Angeles, CA 90095, USA
+    schemaKey: Affiliation
+  identifier: 0000-0002-8851-7236
+  includeInCitation: true
+  name: Park, Chang Sin
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/05ymca674
+    name: McGovern Institute for Brain Research
+    schemaKey: Affiliation
+  identifier: 0000-0001-7297-0717
+  includeInCitation: true
+  name: Zhang, Qiangge
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  identifier: 0000-0003-2247-0081
+  includeInCitation: true
+  name: Yun, Dae Hee
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
   email: miram@mit.edu
   identifier: 0000-0001-8475-6048
   includeInCitation: true
   name: Moukheiber, Mira
   roleName:
   - dcite:Software
+  - dcite:Author
   schemaKey: Person
-- affiliation: []
-  email: viczhao@mit.edu
-  identifier: 0000-0001-9694-7132
+- affiliation:
+  - name: Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  - identifier: https://ror.org/05ymca674
+    name: McGovern Institute for Brain Research
+    schemaKey: Affiliation
+  identifier: 0000-0002-8021-277X
   includeInCitation: true
-  name: Zhao, Victor
+  name: Feng, Guoping
   roleName:
-  - dcite:Software
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/046rm7j60
+    name: University of California, Los Angeles
+    schemaKey: Affiliation
+  - name: Department of Psychiatry and Biobehavioral Sciences, David Geffen School
+      of Medicine at UCLA, Los Angeles, CA 90095, USA
+    schemaKey: Affiliation
+  identifier: 0000-0003-3705-7935
+  includeInCitation: true
+  name: Yang, X. William
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/00cvxb145
+    name: University of Washington
+    schemaKey: Affiliation
+  identifier: 0000-0002-5291-1469
+  includeInCitation: true
+  name: Keene, Christopher Dirk
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/04a9tmd77
+    name: Icahn School of Medicine at Mount Sinai
+    schemaKey: Affiliation
+  identifier: 0000-0002-3208-1154
+  includeInCitation: true
+  name: Hof, Patrick R.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  - name: Department of Otolaryngology, Harvard Medical School, Boston, MA 02114,
+      USA
+    schemaKey: Affiliation
+  - identifier: https://ror.org/05ymca674
+    name: McGovern Institute for Brain Research
+    schemaKey: Affiliation
+  identifier: 0000-0002-5312-6729
+  includeInCitation: true
+  name: Ghosh, Satrajit S.
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/002pd6e78
+    name: Massachusetts General Hospital
+    schemaKey: Affiliation
+  identifier: 0000-0002-3940-9861
+  includeInCitation: true
+  name: Frosch, Matthew P.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/022z6jk58
+    name: MIT Lincoln Laboratory
+    schemaKey: Affiliation
+  identifier: 0009-0003-3097-990X
+  includeInCitation: true
+  name: Brattain, Laura J.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - name: Department of Brain and Cognitive Sciences, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  - name: Department of Chemical Engineering, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  - identifier: https://ror.org/042nb2s44
+    name: Massachusetts Institute of Technology
+    schemaKey: Affiliation
+  - name: Picower Institute for Learning and Memory, MIT, Cambridge, MA 02139, USA
+    schemaKey: Affiliation
+  identifier: 0000-0002-8167-3340
+  includeInCitation: true
+  name: Chung, Kwanghun
+  roleName:
+  - dcite:Author
   schemaKey: Person
 - contactPoint: []
   identifier: https://ror.org/01cwqze88
@@ -100,8 +375,111 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
   url: http://www.nih.gov/
+- awardNumber: '1122374'
+  identifier: https://ror.org/021nxhr62
+  includeInCitation: false
+  name: National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/01d35cw23
+  includeInCitation: false
+  name: Burroughs Wellcome Fund
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/003ghvj67
+  includeInCitation: false
+  name: McKnight Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/05nzwyq50
+  includeInCitation: false
+  name: JPB Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- includeInCitation: false
+  name: Nancy and Buster Alvord Endowment
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/03a63f080
+  includeInCitation: false
+  name: Brain & Behavior Research Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- includeInCitation: false
+  name: Searle Scholars Program
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: IBS-R026-D1
+  identifier: https://ror.org/00y0zf565
+  includeInCitation: false
+  name: Institute for Basic Science
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R026-D1
+  identifier: https://ror.org/00y0zf565
+  includeInCitation: false
+  name: Institute for Basic Science
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: P50AG005134
+  identifier: https://ror.org/049v75w11
+  includeInCitation: false
+  name: National Institute on Aging
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: P30AG066509
+  identifier: https://ror.org/049v75w11
+  includeInCitation: false
+  name: National Institute on Aging
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: U01MH117072
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: RF1MH121270
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: RF1MH128888
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R24MH117295
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: DP2ES027992
+  identifier: https://ror.org/00j4k1h63
+  includeInCitation: false
+  name: National Institute of Environmental Health Sciences
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2021-06-01T14:35:34.166648+00:00'
-datePublished: '2023-10-28T07:36:51.554373+00:00'
 description: This dataset contains images of 1 mm sections of human brain tissue showing
   nuclei, NeuN+ cells and blood vessels. Each tissue section was first SHIELD-processed
   for protein protection and delipidated to clear the tissue. The tissues were stained
@@ -111,29 +489,14 @@ description: This dataset contains images of 1 mm sections of human brain tissue
   at a resolution of ~2.5 um x 3.6 um x 2.5 um. Each slab was imaged using multiple
   stacks. Offset transforms are included with the dataset to enable reconstruction
   of each slab.
-doi: 10.80507/dandi.123456/0.123456.1234
 ethicsApproval: []
 id: DANDI:000108/draft
 identifier: DANDI:000108
-keywords: []
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/000108/versions/draft/assets/
 name: Light sheet imaging of the human brain
-protocol: []
-publishedBy:
-  endDate: '2023-10-28T07:36:51.554373+00:00'
-  id: urn:uuid:915cf197-79ed-4471-b4cb-28894e9676c5
-  name: DANDI publish
-  schemaKey: PublishActivity
-  startDate: '2023-10-28T07:36:51.554373+00:00'
-  wasAssociatedWith:
-  - id: urn:uuid:fa374805-b86c-42bf-88a5-35c22825eaa4
-    identifier: RRID:SCR_017571
-    name: DANDI API
-    schemaKey: Software
-    version: 0.1.0
 relatedResource:
 - name: Dashboard for available data
   relation: dcite:IsSupplementedBy
@@ -145,10 +508,17 @@ relatedResource:
   repository: DANDI
   schemaKey: Resource
   url: https://dandiarchive.org/dandiset/000026/draft/files?location=sub-KC001%2F
+- identifier: https://doi.org/10.1126/science.adh9979
+  name: Integrated platform for multiscale molecular imaging and phenotyping of the
+    human brain
+  relation: dcite:IsDescribedBy
+  repository: Science
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1126/science.adh9979
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.0
-studyTarget: []
 url: https://dandiarchive.org/dandiset/000108/draft
 version: draft
 wasGeneratedBy:

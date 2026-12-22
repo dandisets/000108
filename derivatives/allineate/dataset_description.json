@@ -1,0 +1,33 @@
+{
+  "Name": "Stack of the light-sheet slabs of sub-MITU01 in the space of its MRI",
+  "BIDSVersion": "1.11.2",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "DatasetLinks": {
+    "EPIC": "https://dandiarchive.org/dandiset/000108/draft/files?location=derivatives%2FEPIC"
+  },
+  "HowToAcknowledge": "Please cite the source datasets, DANDI:000108 (light sheet) and DANDI:000026 (MRI).",
+  "ReferencesAndLinks": [
+    "https://dandiarchive.org/dandiset/000108/draft",
+    "https://dandiarchive.org/dandiset/000026/draft",
+    "https://github.com/sensein/allineate"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "allineate, scripts/align",
+      "Description": "Each slab was fitted to the photo of its section and to the MRI. A joint fit of all sections gave the planes. The slabs were corrected for uneven illumination, cut between their two faces and resampled to 0.12 mm.",
+      "CodeURL": "https://github.com/sensein/allineate/tree/f23c88fed80255ea09b85d34b3502a1d4f84eb92/scripts/align"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://dandiarchive.org/dandiset/000108/draft",
+      "Version": "draft, 22 December 2026"
+    },
+    {
+      "URL": "https://dandiarchive.org/dandiset/000026/draft",
+      "Version": "draft, asset f29d8fd2-203d-4254-938e-986844923498"
+    }
+  ],
+  "Description": "Overview volumes for viewing and for finding a place. For measurements use the original strips with the matrices in slabs.json of the code repository."
+}
