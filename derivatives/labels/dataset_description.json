@@ -1,0 +1,30 @@
+{
+  "Name": "Draft labels of layers and regions on the light-sheet slabs of sub-MITU01",
+  "BIDSVersion": "1.11.2",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Description": "Made by software, not checked by a person. White matter, layers and named regions of the MRI of this brain, carried onto each slab.",
+  "HowToAcknowledge": "Please cite the source datasets, DANDI:000108 (light sheet) and DANDI:000026 (MRI and layer labels).",
+  "ReferencesAndLinks": [
+    "https://dandiarchive.org/dandiset/000108/draft",
+    "https://dandiarchive.org/dandiset/000026/draft",
+    "https://github.com/sensein/allineate"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "allineate, labels.py",
+      "Description": "Affine place of the slab in the MRI, then a smooth bend (FireANTs) that leaves out missing tissue. Regions by brainchop 1.2.3 (mindsnap).",
+      "CodeURL": "https://github.com/sensein/allineate"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://dandiarchive.org/dandiset/000108/draft",
+      "Version": "draft, December 26, 2026"
+    },
+    {
+      "URL": "https://dandiarchive.org/dandiset/000026/draft",
+      "Version": "draft; assets and checksums are in each JSON file"
+    }
+  ]
+}

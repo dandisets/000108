@@ -16994,3 +16994,7 @@
 	path = derivatives/allineate/sub-MITU01/micr/sub-MITU01_sample-hemisphere_stain-YO_space-individual_desc-stacked_SPIM.ome.zarr
 	url = https://github.com/dandizarrs/50551cd5-1e92-456f-8425-f72ea51d1b50
 	datalad-id = 46cabb73-fee3-4d5e-a778-a6316fb07ac5
+[submodule "derivatives/labels/sub-MITU01/micr/sub-MITU01_sample-hemisphere_desc-labels_SPIM.ome.zarr"]
+	path = derivatives/labels/sub-MITU01/micr/sub-MITU01_sample-hemisphere_desc-labels_SPIM.ome.zarr
+	url = https://github.com/dandizarrs/6464ac23-58a7-43f5-a86d-598ca320bd0e
+	datalad-id = 32571472-140f-40ad-81e4-eae921088ab8

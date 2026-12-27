@@ -1,0 +1,13 @@
+{
+ "Description": "All draft labels on the slabs of this brain: layers, regions, BA 44/45, certainty, and the place of each slab in its MRI. Made by software, not checked by a person.",
+ "status": "made by software, not checked by a person",
+ "checked_by_person": false,
+ "License": "CC-BY-4.0",
+ "SpatialReference": "bids:raw:derivatives/EPIC/sub-MITU01/ses-MRI/anat/sub-MITU01_ses-MRI_flip-2_VFA.ome.zarr",
+ "Sources": [
+  "bids:raw:derivatives/EPIC/sub-MITU01/ses-MRI/anat/sub-MITU01_ses-MRI_flip-2_VFA.ome.zarr",
+  "https://api.dandiarchive.org/api/assets/0be7c404-e354-4cdf-a627-2f83fcf59c63/download/",
+  "https://api.dandiarchive.org/api/assets/4c5d11f5-8490-445a-ad0e-98dc2a36b77a/download/"
+ ],
+ "held_out": "Held out for testing in the anyzoom project: do not train or tune with these labels, and do not use them to fit or change the place of a slab."
+}
